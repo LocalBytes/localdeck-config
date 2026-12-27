@@ -1,6 +1,12 @@
 # Changelog
 
-## [Unreleased](https://github.com/LocalBytes/localdeck-config/compare/v0.8...main)
+## [Unreleased](https://github.com/LocalBytes/localdeck-config/compare/v0.8.1...main)
+
+## [v0.8.1](https://github.com/LocalBytes/localdeck-config/releases/tag/v0.8.1)
+
+### Changed
+
+- Dependency updates
 
 ## [v0.8](https://github.com/LocalBytes/localdeck-config/releases/tag/v0.8)
 
