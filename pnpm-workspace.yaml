@@ -4,10 +4,10 @@ packages:
   - '!**/test/**'
 
 catalog:
-  nuxt: ^4.5.2
+  nuxt: ^4.7.1
   typescript: ^6.0.3
-  vite: ^8.3.0
-  vitest: ^5.0.1
+  vite: ^8.4.6
+  vitest: ^5.1.2
 
 allowBuilds:
   '@parcel/watcher': true
